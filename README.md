@@ -1,7 +1,12 @@
 # Gagé Orquídeas
 
-Modelo de site para a Gagé Orquídeas, floricultura especializada em orquídeas em Conselheiro Lafaiete/MG. Amostra para aprovação da cliente.
+Modelo de site para a Gagé Orquídeas, em Conselheiro Lafaiete/MG. Amostra para aprovação da cliente.
 
-O site inteiro está em `index.html`: visual, fotos, fontes, busca e carrinho. O pedido abre no WhatsApp com a mensagem pronta.
+- `index.html`: o site e o painel. O painel abre com `#editar` no fim do endereço.
+- `produtos.json`: nomes, preços, fotos, horário e WhatsApp publicados. Com `{}`, o site usa os dados de exemplo.
 
-Para mudar nome, foto ou preço, edite a lista `const P=[` no fim do arquivo. Para mostrar um preço, acrescente `p:'R$ 00,00'` ao produto.
+## Colocar no ar o que foi mudado no painel
+
+1. No painel, toque em "Baixar alterações".
+2. Envie o arquivo `produtos.json` para este repositório, no lugar do atual.
+3. Espere um ou dois minutos e atualize o site.
